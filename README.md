@@ -18,6 +18,7 @@ Pilih **satu** track. Track satu lagi ialah cabaran tambahan.
 ```
 devsecops-lab/
 ├── aspnet-app/     Track A: app, Dockerfile
+├── express-cosign/ App Express ringkas untuk latihan cosign (Modul 6, pilihan)
 ├── laravel-app/    Track B: app, Dockerfile
 ├── k8s/            Manifest Kubernetes (sasaran latihan IaC)
 └── terraform/      Konfigurasi Terraform (sasaran latihan IaC, jangan apply)
